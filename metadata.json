@@ -1,0 +1,6 @@
+{
+  "name": "Wonder of Atlas",
+  "description": "A luxury editorial travel and cultural exploration atlas featuring Switzerland, Japan, India, and South Korea.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
